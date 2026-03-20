@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/leafscan-ai/sw.js', { scope: '/leafscan-ai/' })})}
