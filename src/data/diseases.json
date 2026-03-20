@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Powdery Mildew",
+    "symptoms": "Appears as white or grayish powdery spots or patches on the surfaces of leaves, stems, and buds, often looking like a dusting of flour."
+  },
+  {
+    "name": "Root Rot",
+    "symptoms": "Causes leaves to yellow and wilt even when the soil is moist, with roots turning soft, mushy, and dark brown or black instead of firm and white."
+  },
+  {
+    "name": "Leaf Spot",
+    "symptoms": "Characterized by small, distinct brown or black spots on leaves, often surrounded by a yellow halo, which can eventually merge into larger dead patches."
+  },
+  {
+    "name": "Botrytis (Gray Mold)",
+    "symptoms": "Produces a fuzzy, grayish-brown mold on flowers, leaves, and stems, especially in cool and humid environments, leading to rapid tissue decay."
+  },
+  {
+    "name": "Rust",
+    "symptoms": "Identified by small, raised orange, yellow, or reddish-brown pustules typically found on the undersides of leaves that release powdery spores."
+  },
+  {
+    "name": "Sooty Mold",
+    "symptoms": "A black, soot-like fungal coating on leaves and stems that grows on sticky 'honeydew' left behind by sap-sucking insects like aphids."
+  },
+  {
+    "name": "Blight",
+    "symptoms": "Causes rapid and extensive browning, withering, and death of plant tissues such as leaves, stems, and flowers, often spreading very quickly."
+  },
+  {
+    "name": "Anthracnose",
+    "symptoms": "Results in sunken, dark-colored spots or lesions on leaves, stems, or fruit, which may develop pinkish spore masses during wet weather."
+  },
+  {
+    "name": "Downy Mildew",
+    "symptoms": "Shows as yellow or pale green patches on upper leaf surfaces and a corresponding fuzzy white, gray, or purple mold growth on the undersides."
+  },
+  {
+    "name": "Mosaic Virus",
+    "symptoms": "Produces mottled, streaked, or mosaic patterns of yellow and green on leaves, often accompanied by leaf distortion and stunted plant growth."
+  }
+]
